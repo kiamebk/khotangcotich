@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { HashRouter as Router, Routes, Route } from 'react-router-dom';
 import { Navbar, BottomNav } from './components/Navigation';
 import { GlobalAudioPlayer } from './components/GlobalAudioPlayer';
 import { AudioProvider } from './context/AudioContext';
